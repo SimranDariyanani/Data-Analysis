@@ -1,9 +1,38 @@
-# 100days-of-machinelearning
-Welcome to my immersive 100-day journey through the captivating realms of Machine Learning! 
-In this repository, I document my  progress, insights, and code snippets as I delve into the vast landscape of ML concepts, overcome challenges, and decode the intricacies of data science. 
-Explore my day-wise journal entries to witness the evolution of my understanding and skills in Machine Learning. Each day brings new discoveries, challenges, and triumphs.https://www.linkedin.com/in/simran-dariyanani
-Feel free to explore, learn, and contribute! Your insights, suggestions, and discussions are highly valued. Whether you're a seasoned professional or just starting your ML adventure, let's embark on this enriching learning experience together!
-Connect with me on LinkedIn : https://www.linkedin.com/in/simran-dariyanani
+# Data Analysis
+# Hi, I'm Simran
+
+### Aspiring Data Analyst | Python | SQL | Power BI | Excel
+
+I'm passionate about data analysis and transforming raw data into meaningful insights.
+
+Currently focused on strengthening my technical skills, solving practical problems, and building projects in data analytics.
+
+### Tech Stack & Skills
+
+### Programming & Data Analysis
+
+- Python
+- SQL
+- Excel
+- Statistics
+
+### Data Visualization
+
+- Power BI
+- Matplotlib
 
 
-Let's #CodeWithMe and conquer Machine Learning in 100 days! 
+## 📚 What I'm Working On
+
+- Strengthening my Python programming skills.
+
+- Practicing SQL queries and database operations.
+  
+- Learning data visualization using Power BI.
+  
+- Improving my Excel skills for data analysis.
+  
+- Building practical projects to apply my knowledge.
+
+### Learning consistently, building projects, and growing one step at a time.
+
